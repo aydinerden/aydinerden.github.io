@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-who-holds-the-decision-rights-acquisitions-investor-vetoes
 excerpt: ''
-date: 2026-12-28
+date: 2026-12-27
 venue: 'SSRN'
 onlineurl: 'https://doi.org/10.2139/ssrn.7602239'
 avesisurl: 'https://avesis.marmara.edu.tr/yayin/895d374a-70a7-4b74-b5a3-5afb2220c2a8/who-holds-the-decision-rights-acquisitions-investor-vetoes-and-platform-rules-in-turkiyes-mobile-game-industry-20132025'

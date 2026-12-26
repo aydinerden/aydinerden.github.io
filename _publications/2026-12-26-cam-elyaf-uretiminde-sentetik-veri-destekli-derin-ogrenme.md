@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-cam-elyaf-uretiminde-sentetik-veri-destekli-derin-ogrenme
 excerpt: ''
-date: 2026-12-27
+date: 2026-12-26
 venue: 'Yönetim Bilişim Sistemleri Dergisi'
 onlineurl: 'https://dergipark.org.tr/tr/pub/ybs/article/1838282'
 avesisurl: 'https://avesis.marmara.edu.tr/yayin/edc4f748-4d10-42c6-8f5e-61871457e0f5/cam-elyaf-uretiminde-sentetik-veri-destekli-derin-ogrenme-tabanli-kalite-kontrol-otonom-bir-karar-destek-sistemi-yaklasimi'
